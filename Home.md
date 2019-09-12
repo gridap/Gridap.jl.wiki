@@ -4,7 +4,7 @@ Welcome to the Gridap.jl wiki!
 
 ### First steps
 
-- Start learning Julia
+- [Start learning Julia](https://github.com/gridap/Gridap.jl/wiki/Start-learning-Julia)
 
 
 ### How to ...
