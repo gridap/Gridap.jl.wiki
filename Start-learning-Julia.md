@@ -9,5 +9,12 @@
 - Setup your favorite text editor or IDE to work with Julia code  (see [[VIM as Julia IDE]], or [[Juno as Julia IDE]])
 - Read the documentation of `Pkg`, the Julia package manager (sections 2., 3., and 4. are the important ones) https://julialang.github.io/Pkg.jl/v1/ 
 - Create your first Julia package (see [[How to create a new Julia package]])
-- Implement something in your first Julia package as an exercise.
+- Implement something in your first Julia package as an exercise. **TODO here we can put some examples**
 - Make sure that you understand multiple dispatch and the Julia type system. (See sections https://docs.julialang.org/en/v1/manual/types/ and https://docs.julialang.org/en/v1/manual/methods/ of the Julia manual) 
+
+### In case of doubts or questions...
+
+- Keep calm and read the Julia manual https://docs.julialang.org/en/v1/manual/
+- Ask to Gridap developers **TODO we need a mailing list**
+- Open a question in http://discourse.julialang.org
+- If you are certain that you have found a bug in Julia, report it via the Julia issue tracker https://github.com/JuliaLang/julia/issues
