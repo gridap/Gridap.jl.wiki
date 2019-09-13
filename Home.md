@@ -1,5 +1,7 @@
 Welcome to the Gridap.jl wiki!
 
+This page provides a collection of resources to make life easier to Gridap developers.
+
 ## Contents
 
 ### First steps
