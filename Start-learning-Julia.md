@@ -22,3 +22,4 @@
 
 ### Additional resources
 - Official list of Julia learning resources https://julialang.org/learning/
+- Julia Youtube channel https://www.youtube.com/user/JuliaLanguage
