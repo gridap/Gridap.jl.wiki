@@ -3,6 +3,7 @@
 - Download and install Julia (at least version 1.1.0) https://julialang.org/downloads/
 - Read the "Getting started" section of the Julia manual https://docs.julialang.org/en/v1/manual/getting-started/
 - Do the introductory tutorials in https://github.com/JuliaComputing/JuliaBoxTutorials
+- Take a look to the official Julia learning resources webpage https://julialang.org/learning/ 
 - Open an account in http://discourse.julialang.org/. This is a great place to ask questions and interact with the Julia community.
 
 ## What to do next
@@ -18,3 +19,6 @@
 - Ask to Gridap developers **TODO we need a mailing list**
 - Open a question in http://discourse.julialang.org
 - If you are certain that you have found a bug in Julia, report it via the Julia issue tracker https://github.com/JuliaLang/julia/issues
+
+### Additional resources
+- Official list of Julia learning resources https://julialang.org/learning/
