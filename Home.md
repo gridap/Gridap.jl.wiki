@@ -5,6 +5,7 @@ Welcome to the Gridap.jl wiki!
 ### First steps
 
 - [[Start learning Julia]]
+- [[Start learning Gridap]]
 
 ### IDEs
 
