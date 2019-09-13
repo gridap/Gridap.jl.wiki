@@ -12,6 +12,12 @@ Welcome to the Gridap.jl wiki!
 - [[VIM as Julia IDE]]
 - [[Juno as Julia IDE]]
 
+
+### Workflows
+
+- [[REPL based workflow]]
+- [[Juno based workflow]]
+
 ### How to ...
 - [[How to create a new Julia package]]
 - [[How to build the documentation locally]]
