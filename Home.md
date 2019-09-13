@@ -6,6 +6,10 @@ Welcome to the Gridap.jl wiki!
 
 - [[Start learning Julia]]
 
+### IDEs
+
+- [[VIM as Julia IDE]]
+- [[Juno as Julia IDE]]
 
 ### How to ...
 - [[How to create a new Julia package]]
