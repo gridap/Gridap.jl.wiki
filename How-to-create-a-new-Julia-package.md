@@ -2,12 +2,14 @@
 
 PkgTemplates is a Julia package for creating new Julia packages in an easy, repeatable, and customizable way.
 
+We provide here a short outline of the usage of this package. For more info, see the [official package documentation](https://invenia.github.io/PkgTemplates.jl/stable/).
+
 ## Package installation
 
 The first time you use PkgTemplates in your environment, you need to install it.
 
 ```julia
-julia> add PkgTemplates
+pkg> add PkgTemplates
 ```
 
 ## Module load
