@@ -34,7 +34,7 @@ In addition, some of the template information (`user`, `host`, `license`, `autho
 
 Plugins are one of the the strengths of PkgTemplates's customization. 
 
-**Gridap.jl** project use `TravisCI` (to generate the required files for Continuous Integration with TraviCI), and `Codecov` (to create the required files to code coverage measurement).
+**Gridap.jl** project use `TravisCI` (to generate the required files for Continuous Integration with TraviCI), and `Codecov` (to create the required files to code coverage measurement). `GithubPages` can be also used to integrate the  automated documentation generation.
 
 ## Package generation
 
@@ -44,8 +44,6 @@ To generate an already defined package, one can apply the `generate` function to
 julia> generate("MyPkg", t)
 ```
 # Gridap.jl recommended template
-
-
 
 ```julia
 julia> add PkgTemplates
@@ -59,6 +57,7 @@ julia> t = Template(;
            plugins=[
                TravisCI(),
                Codecov(),
+               GitHubPages(),
            ],
        )
 julia> generate("MyPkg", t)
