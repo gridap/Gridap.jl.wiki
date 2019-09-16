@@ -20,7 +20,7 @@ julia> using PkgTemplates
 
 ## Package definition
 
-Once the `PkgTemplates` have been loaded, you have to use its `Template` function to define a new package template.
+Once PkgTemplates have been loaded, you have to use its `Template` function to define a new package template.
 
 The simplest template requires no arguments. You should have configured Git (at least) `user.name`, `user.email` and `github.user` set up globally with `git config --global`.
 
@@ -38,7 +38,7 @@ Plugins are one of the the strengths of PkgTemplates's customization.
 
 ## Package generation
 
-To generate an already defined package, one can apply the `generate` function to the previously defined package.
+To generate an already defined package, one can apply the `generate` function to a previously defined package.
 
 ```
 julia> generate("MyPkg", t)
