@@ -9,7 +9,14 @@ We provide here a short outline of the usage of this package. For more info, see
 The first time you use PkgTemplates in your environment, you need to install it.
 
 ```julia
+# Type ] to enter in pgk mode
 pkg> add PkgTemplates
+```
+
+If you have installed PkgTemplates some time ago, it is a good idea to update it.
+
+```julia
+pkg> up PkgTemplates
 ```
 
 ## Module load
@@ -42,7 +49,7 @@ Plugins are one of the the strengths of PkgTemplates's customization.
 
 To generate an already defined package, one can apply the `generate` function to a previously defined package.
 
-```
+```julia
 julia> generate("MyPkg", t)
 ```
 # Gridap.jl recommended template
@@ -54,7 +61,7 @@ julia> t = Template(;
            license="MIT",
            authors=["Your name", "Large Scale Scientific Computing"],
            julia_version=v"1.1",
-           dir="~/code",
+           dir=pwd(),
            ssh=true,
            plugins=[
                TravisCI(),
