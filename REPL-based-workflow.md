@@ -2,7 +2,7 @@
 
 This is a recommended workflow in order to boost productivity, when writing julia code using a conventional text editor (e.g., vim, emacs, gedit) and executing it via the Julia REPL (Read, Evaluate, and Print Loop).
 
-## The Golden rule
+## Follow this rule
 
 The golden rule of the workflow is very simple: **DO NOT CLOSE THE JULIA REPL UNTIL IT IS STRICTLY NEEDED**. Each time you close the REPL most of the just-in-time (JIT) compiled code will be deleted. The next time you open the REPL all your code will be JIT-compiled again, causing a significant overhead for large projects.
 
@@ -41,5 +41,13 @@ The key is to develop the new code without changing anything in the project. If 
 
 ## Editing small parts of the project
 
+In some cases, however, it is required to edit small parts of the code to fix bugs, etc. Instead to close the REPL each time you modify something, you can use the [Revise.jl package](https://github.com/timholy/Revise.jl). Revise will make the changes visible in the REPL without the need to close it again and again.
+
+```julia
+pkg> add Revise # Install it the first time
+julia> using Revise
+# Edit code in the project, and the changes will be available in the REPL automatically
+```
+Revise is a very useful tool, but cannot deal with arbitrary changes in the code. Typically, it works fine if you only modify code in a function body. If you have to change the code structure a lot, it is better to proceed as if you were adding new functionality as explained above.
 
 
