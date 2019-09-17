@@ -8,6 +8,7 @@
 
 ## What to do next
 - Setup your favorite text editor or IDE to work with Julia code  (see [[VIM as Julia IDE]], or [[Juno as Julia IDE]])
+- Choose your favorite development workflow and read the corresponding guidelines ([[REPL based workflow]], [[Juno based workflow]]).
 - Read the documentation of `Pkg`, the Julia package manager (sections 2., 3., and 4. are the important ones) https://julialang.github.io/Pkg.jl/v1/ 
 - Create your first Julia package (see [[How to create a new Julia package]])
 - Implement something in your first Julia package as an exercise. **TODO here we can put some examples**
