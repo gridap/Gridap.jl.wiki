@@ -39,6 +39,13 @@ julia> t = Template()
 
 In addition, some of the template information (`user`, `host`, `license`, `authors`, `dir`, `julia_version`, `ssh`, `dev`, `manifest` and `plugins`) can be customized.
 
+To see all options of function `Template`, use the Julia help mode:
+
+```julia
+# Type ? to enter help mode
+help?> Template
+```
+
 ### Plugins
 
 Plugins are one of the the strengths of PkgTemplates's customization. 
