@@ -12,7 +12,9 @@
 - Read the documentation of `Pkg`, the Julia package manager (sections 2., 3., and 4. are the important ones) https://julialang.github.io/Pkg.jl/v1/ 
 - Create your first Julia package (see [[How to create a new Julia package]])
 - Implement something in your first Julia package as an exercise. **TODO here we can put some examples**
-- Make sure that you understand multiple dispatch and the Julia type system. (See sections https://docs.julialang.org/en/v1/manual/types/ and https://docs.julialang.org/en/v1/manual/methods/ of the Julia manual) 
+- Make sure that you have followed the performance tips in your test project https://docs.julialang.org/en/v1/manual/performance-tips/index.html
+- Make sure that you understand multiple dispatch and the Julia type system. (See sections https://docs.julialang.org/en/v1/manual/types/ and https://docs.julialang.org/en/v1/manual/methods/ of the Julia manual)
+
 
 ### In case of doubts or questions...
 
