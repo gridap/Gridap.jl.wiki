@@ -4,7 +4,7 @@ This is a recommended workflow in order to boost productivity, when writing juli
 
 ## Follow this rule
 
-The golden rule of the workflow is very simple: **DO NOT CLOSE THE JULIA REPL UNTIL IT IS STRICTLY NEEDED**. Each time you close the REPL most of the just-in-time (JIT) compiled code will be deleted. The next time you open the REPL all your code will be JIT-compiled again, causing a significant overhead for large projects.
+The rule is very simple: **DO NOT CLOSE THE JULIA REPL UNTIL IT IS STRICTLY NEEDED**. Each time you close the REPL most of the just-in-time (JIT) compiled code will be deleted. The next time you open the REPL all your code will be JIT-compiled again, causing a significant overhead for large projects.
 
 ## A simple scenario
 
@@ -24,7 +24,7 @@ julia> include("code.jl") #Execute code. Then, see results, edit code
 # etc
 ```
 
-In this way, most of the code will be JIT-compiled only the first time you include it, boosting your development workflow. In many cases it is recommended to enclose all the code in the file `code.jl` in a module. With this, we isolate each execution of the code.
+In this way, most of the code will be JIT-compiled only the first time you include it, boosting your productivity. In many cases it is recommended to enclose all the code in the file `code.jl` in a module. With this, we isolate each execution of the code.
 
 ## Adding new functionality to a project
 
@@ -37,7 +37,7 @@ julia> include("newstuff.jl"); include("newstufftest.jl") # Test new code, see r
 # Etc.
 ```
 
-The key is to develop the new code without changing anything in the project. If you change the something inside the project, you would need to close the REPL and open again, needing to JIT-compile a lot of code again. Once the new functionality is working, you can move it to the project.
+The key is to develop the new code without changing anything in the project. If you change the something inside the project, you would need to close the REPL and open again, needing to JIT-compile a lot of code again. Once the new functionality is working, you can move it to the project and keep the tests in the test folder.
 
 ## Editing small parts of the project
 
@@ -46,8 +46,8 @@ In some cases, however, it is required to edit small parts of the code to fix bu
 ```julia
 pkg> add Revise # Install it the first time
 julia> using Revise
-# Edit code in the project, and the changes will be available in the REPL automatically
+# Edit code in the project. The changes will be available in the REPL automatically
 ```
-Revise is a very useful tool, but cannot deal with arbitrary changes in the code. Typically, it works fine if you only modify code in a function body. If you have to change the code structure a lot, it is better to proceed as if you were adding new functionality as explained above.
+Revise is a very useful tool, but cannot deal with arbitrary changes in the code. Typically, it works fine if you only modify code inside function bodies. If you have to change the code structure a lot, it is better to comment out the concerned code and proceed as if you were adding new functionality as explained above.
 
 
