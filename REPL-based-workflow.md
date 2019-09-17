@@ -46,6 +46,7 @@ In some cases, however, it is required to edit small parts of the code to fix bu
 ```julia
 pkg> add Revise # Install it the first time
 julia> using Revise
+julia> using MyProject
 # Edit code in the project. The changes will be available in the REPL automatically
 ```
 Revise is a very useful tool, but cannot deal with arbitrary changes in the code. Typically, it works fine if you only modify code inside function bodies. If you have to change the code structure a lot, it is better to comment out the concerned code and proceed as if you were adding new functionality as explained above.
