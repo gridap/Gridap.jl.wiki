@@ -17,7 +17,7 @@ $ julia code.jl #Execute code. Then, see results, edit code
 ```
 
 **The proper way to to this** is to open the Julia REPL only once and include code as many times as you want.
-```
+``` julia
 $ julia # Open REPL
 julia> include("code.jl") #Execute code. Then, see results, edit code
 julia> include("code.jl") #Execute code. Then, see results, edit code
@@ -26,4 +26,20 @@ julia> include("code.jl") #Execute code. Then, see results, edit code
 
 In this way, most of the code will be JIT-compiled only the first time you include it, boosting your development workflow. In many cases it is recommended to enclose all the code in the file `code.jl` in a module. With this, we isolate each execution of the code.
 
-## Working with a (large) project
+## Adding new functionality to a project
+
+Say you want to add new functionality to a project called `MyProject`. The effective way to do this is via test-driven development. Write the new functionality and the code that tests it in two files (e.g.`newstuff.jl` `newstufftest.jl`) typically in the `test` folder of your project. Then, open a REPL
+ 
+```julia
+julia> using MyProject
+julia> include("newstuff.jl"); include("newstufftest.jl") # Test new code, see results, edit code
+julia> include("newstuff.jl"); include("newstufftest.jl") # Test new code, see results, edit code
+# Etc.
+```
+
+The key is to develop the new code without changing anything in the project. If you change the something inside the project, you would need to close the REPL and open again, needing to JIT-compile a lot of code again. Once the new functionality is working, you can move it to the project.
+
+## Editing small parts of the project
+
+
+
