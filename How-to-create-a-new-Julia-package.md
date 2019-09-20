@@ -1,6 +1,6 @@
-# PkgTemplates
+# Create a julia package template
 
-PkgTemplates is a Julia package for creating new Julia packages in an easy, repeatable, and customizable way.
+[PkgTemplates](https://invenia.github.io/PkgTemplates.jl/stable/) is a Julia package for creating new Julia packages in an easy, repeatable, and customizable way.
 
 We provide here a short outline of the usage of this package. For more info, see the [official package documentation](https://invenia.github.io/PkgTemplates.jl/stable/).
 
@@ -62,7 +62,6 @@ julia> generate("MyPkg", t)
 # Gridap.jl recommended template
 
 ```julia
-julia> add PkgTemplates
 julia> using PkgTemplates
 julia> t = Template(;
            license="MIT",
@@ -78,4 +77,18 @@ julia> t = Template(;
        )
 julia> generate("MyPkg", t)
 ```
+
+# Create a documentation template
+
+[Documenter](https://juliadocs.github.io/Documenter.jl/stable) is a julia package for building documentation of julia projects.
+
+Official [Documenter](https://juliadocs.github.io/Documenter.jl/stable) web page contains enough and clear information on how to create and develop documentation for julia projects. 
+
+In this section we only enumerate the required steps to create from scratch a [Documenter] project in order to enable automatic documentation deployment for GitHub hosted projects using TravisCI.
+
+1. Setup the folder structure ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/guide/#Setting-up-the-Folder-Structure-1)) 
+2. Create a TravisCI account ([+info](https://travis-ci.com/signin)) and accept to install it from GitHub([+info](https://github.com/settings/installations)).
+3. Create a pair of SSH keys ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#SSH-Deploy-Keys-1)). Configure TravisCI and GitHub integration adding this keys to `settings`.
+4. Configure TravisCI to add a new job to create the documentation ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#.travis.yml-Configuration-1)).
+5. Edit the `make.jl` julia file to enable automatic deployment throught GitHub Pages (`gh-pages` branch) ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#The-deploydocs-Function-1))
 
