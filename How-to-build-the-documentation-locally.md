@@ -14,17 +14,15 @@ $ julia --project=docs/
 Inside the Julia REPL you need to load the required dependencies and run the documentation generation script:
 
 ```julia
-julia> using Pkg;                             # (1)
-julia> Pkg.develop(PackageSpec(path=pwd()));  # (2)
-julia> Pkg.instantiate();                     # (3)
-julia> include("docs/make.jl")'               # (4)
+pkg> develop .                   # (1)
+pkg> instantiate                 # (2)
+julia> include("docs/make.jl")   # (3)
 ```
 
 These commands generate the documentation in `$MYPACKAGE_DIR/docs/build` directory. In particular
 
-1. Use the julia package manager (`Pkg`) in the current REPL session.
-2. Make **MyPackage** project available for development.
-3. Resolve and install all required dependencies.
+1. Make **MyPackage** project available for development.
+2. Resolve and install all required dependencies.
 3. Generate the documentation.
 
 After that process, you should be able to dive into your locally generated documentation. 
