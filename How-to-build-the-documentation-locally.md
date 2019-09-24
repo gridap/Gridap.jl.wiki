@@ -23,7 +23,7 @@ julia> include("docs/make.jl")'               # (4)
 These commands generate the documentation in `$MYPACKAGE_DIR/docs/build` directory. In particular
 
 1. Use the julia package manager (`Pkg`) in the current REPL session.
-2. Make **Gridap** project available for development.
+2. Make **MyPackage** project available for development.
 3. Resolve and install all required dependencies.
 3. Generate the documentation.
 
