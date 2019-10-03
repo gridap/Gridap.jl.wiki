@@ -11,3 +11,17 @@ The process of registering a Julia package is very easy thanks to the [JuliaRegi
 4. Trigger the JuliaRegistrator bot: Open the github page of the commit corresponding the version you want to register. Make a comment to this commit mentioning the JuliaRegistrator bot as follows: `@JuliaRegistrator register()`. See an example [here](https://github.com/gridap/Gridap.jl/commit/32175fc2362f25bfd6f594a63f799b6effec8dd3#commitcomment-35339433). This will automatically create a PR in the Julia registry with an entry corresponding to the version you register.
 
 5. Wait a couple of days until the PR is merged. Be patient.
+
+## Preparing your release
+
+This to do before triggering a release.
+
+1. Make sure that all tests in your package are passing.
+
+2. (Only for the Gridap.jl repo). Make sure that the tests in the Tutorials package pass for the Gridap version you are registering.
+
+3. Make sure that the version number in the `Project.toml` is the one you want to register (usually version 0.1.0 for new packages).
+
+4. Make sure that the `Project.toml` has a `[compat]` section. See an example [here](https://github.com/gridap/Gridap.jl/blob/f13376ac9bbd82714a6c8c2f111c4ce0d4cabc9a/Project.toml#L23). Add in this section, the minimum version of Julia supported by your package. Add also version constraints for the dependencies of your package. Make sure that these versions are consistent with the `Manifest.toml` file
+
+5. You are ready to register!
