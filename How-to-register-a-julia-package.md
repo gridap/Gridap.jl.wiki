@@ -22,6 +22,8 @@ Things to be done before triggering a release.
 
 3. Make sure that the version number in the `Project.toml` is the one you want to register (usually version 0.1.0 for new packages).
 
+5. Make sure that your package depends only on registered versions of other packages. For example, it is not recommended to register a package that depends on the "master" version of other package.
+
 4. Make sure that the `Project.toml` has a `[compat]` section. See an example [here](https://github.com/gridap/Gridap.jl/blob/f13376ac9bbd82714a6c8c2f111c4ce0d4cabc9a/Project.toml#L23). Add, in this section, the minimum version of Julia supported by your package. Add also version constraints for the dependencies of your package. Make sure that these versions are consistent with the `Manifest.toml` file.
 
 5. You are ready to register!
