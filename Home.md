@@ -24,3 +24,4 @@ This page provides a collection of resources to make life easier to Gridap devel
 - [[How to create a new Julia package]]
 - [[How to build the documentation locally]]
 - [[How to precompile a package]]
+- [[How to register a julia package]]
