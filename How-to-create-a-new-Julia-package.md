@@ -92,3 +92,31 @@ In this section we only enumerate the required steps to create from scratch a [D
 4. Configure TravisCI to add a new job to create the documentation ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#.travis.yml-Configuration-1)).
 5. Edit the `make.jl` julia file to enable automatic deployment throught GitHub Pages (`gh-pages` branch) ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#The-deploydocs-Function-1))
 
+# Posterior modifications
+As the package `PkgTemplates` does not provide the recommended configuration of `TravisCI` (by the Gridap community). Once created the project with the previous template the CI configuration can be customized with the recommended modifications on the `.travis.yml` as following:
+
+```yml
+# Documentation: http://docs.travis-ci.com/user/languages/julia/
+language: julia
+os:
+  - linux
+julia:
+  - 1.0
+  - 1.3
+notifications:
+  email:
+    on_success: never
+    on_failure: always
+after_success:
+  - julia -e 'using Pkg; Pkg.add("Coverage"); using Coverage; Codecov.submit(process_folder())'
+jobs:
+  include:
+    - stage: Documentation
+      julia: 1.3
+      script: julia --project=docs -e '
+          using Pkg;
+          Pkg.develop(PackageSpec(path=pwd()));
+          Pkg.instantiate();
+          include("docs/make.jl");'
+      after_success: skip
+```
