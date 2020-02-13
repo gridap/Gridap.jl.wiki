@@ -18,7 +18,7 @@ Things to be done before triggering a release.
 
 1. Make sure that all tests in your package are passing.
 
-2. (Only for the Gridap.jl repo). Make sure that the tests in the Tutorials package pass for the Gridap version you are registering.
+2. Make sure that the documentation is compiled without warnings.
 
 3. Make sure that the version number in the `Project.toml` is the one you want to register (usually version 0.1.0 for new packages).
 
@@ -27,3 +27,13 @@ Things to be done before triggering a release.
 4. Make sure that the `Project.toml` has a `[compat]` section. See an example [here](https://github.com/gridap/Gridap.jl/blob/f13376ac9bbd82714a6c8c2f111c4ce0d4cabc9a/Project.toml#L23). Add, in this section, the minimum version of Julia supported by your package. Add also version constraints for the dependencies of your package. Make sure that these versions are consistent with the `Manifest.toml` file.
 
 5. You are ready to register!
+
+## Specific steps to registering Gridap
+
+1. Create a branch `release-x.y` (if it is not already created), where `x,y` match the major and minor version of your release. Use this branch to prepare the release. If your release is the highest in the repository, merge this branch to master (via a PR) before registering the package. Otherwise, do not merge and register from this branch.
+
+2. Push at least a commit into the release branch with a commit message starting with `[full-ci]`. This will trigger the test suites of the Gridap plugins in order to make sure that they work with the version you want to release.
+
+2. Make sure that the tests in the Tutorials package pass for the Gridap version you want to register.
+
+2. Make sure that you are using the most up-to date versions of the dependencies in the `[compat]` section of the `Project.toml` and in the `Manifest.toml`. To this end, remove the `[compat]` section of the `Project.toml` and the `Manifest.toml`. Open a Julia v1.0 session (important) and `resolve` the dependencies from scratch. Construct a new `[compat]` section with the newly generated `Manifest.toml` file.  Commit these changes before registering. 
