@@ -32,7 +32,7 @@ Things to be done before triggering a release.
 
 1. Create a branch `release-x.y` (if it is not already created), where `x,y` match the major and minor version of your release. Use this branch to prepare the release. If your release is the highest in the repository, merge this branch to master (via a PR) before registering the package. Otherwise, do not merge and register from this branch.
 
-2. Make sure that the tests in the Tutorials package pass for the Gridap version you want to register.
-
-2. For non-breaking new versions (e.g. a new patch version), push at least a commit into the release branch with a commit message starting with `[full-ci]`. This will trigger the test suites of the Gridap plugins in order to make sure that your new version is indeed non-breaking.
+2. If you are registering a non-breaking new versions (e.g. a new patch version), make sure that the new version is indeed non-breaking. To this end, we have two mechanisms:
+   - Make sure that the tests in the Tutorials package pass for the Gridap version you want to register.
+   - Push at least a commit into the release branch with a commit message starting with `[full-ci]`. This will trigger the test suites of the Gridap plugins in order to make sure that your new version is indeed non-breaking.
 
