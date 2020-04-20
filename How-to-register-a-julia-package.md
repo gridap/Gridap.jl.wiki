@@ -32,8 +32,7 @@ Things to be done before triggering a release.
 
 1. Create a branch `release-x.y` (if it is not already created), where `x,y` match the major and minor version of your release. Use this branch to prepare the release. If your release is the highest in the repository, merge this branch to master (via a PR) before registering the package. Otherwise, do not merge and register from this branch.
 
-2. Push at least a commit into the release branch with a commit message starting with `[full-ci]`. This will trigger the test suites of the Gridap plugins in order to make sure that they work with the version you want to release.
-
 2. Make sure that the tests in the Tutorials package pass for the Gridap version you want to register.
 
-2. Make sure that you are using the most up-to date versions of the dependencies in the `[compat]` section of the `Project.toml` and in the `Manifest.toml`. To this end, remove the `[compat]` section of the `Project.toml` and the `Manifest.toml`. Open a Julia v1.0 session (important) and `resolve` the dependencies from scratch. Construct a new `[compat]` section with the newly generated `Manifest.toml` file.  Commit these changes before registering. 
+2. For non-breaking new versions (e.g. a new patch version), push at least a commit into the release branch with a commit message starting with `[full-ci]`. This will trigger the test suites of the Gridap plugins in order to make sure that your new version is indeed non-breaking.
+
