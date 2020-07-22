@@ -1,5 +1,3 @@
-# VS Code as Julia IDE
-
 You can follow these steps to set up and work with VS Code as a Julia IDE, using the [Julia extension for Visual
 Studio Code](https://www.julia-vscode.org/). 
 
