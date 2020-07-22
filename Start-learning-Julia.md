@@ -7,7 +7,7 @@
 - Open an account in http://discourse.julialang.org/. This is a great place to ask questions and interact with the Julia community.
 
 ## What to do next
-- Setup your favorite text editor or IDE to work with Julia code  (see [[VIM as Julia IDE]], or [[Juno as Julia IDE]])
+- Setup your favorite text editor or IDE to work with Julia code  (see [[VIM as Julia IDE]], or [[Juno as Julia IDE]], or [[Visual Studio Code as Julia IDE]])
 - Choose your favorite development workflow and read the corresponding guidelines ([[REPL based workflow]], [[Juno based workflow]]). For more information read the [workflow tips](https://docs.julialang.org/en/v1/manual/workflow-tips/) in the official Julia learning resources. 
 - Read the documentation of `Pkg`, the Julia package manager (sections 2., 3., and 4. are the important ones) https://julialang.github.io/Pkg.jl/v1/ 
 - Create your first Julia package (see [[How to create a new Julia package]])
