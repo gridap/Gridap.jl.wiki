@@ -13,7 +13,7 @@ This page provides a collection of resources to make life easier to Gridap devel
 
 - [[VIM as Julia IDE]]
 - [[Juno as Julia IDE]]
-
+- [[Visual Studio Code as Julia IDE]]
 
 ### Workflows
 
