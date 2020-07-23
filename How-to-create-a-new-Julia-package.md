@@ -1,98 +1,66 @@
 # Create a julia package template
 
-[PkgTemplates](https://invenia.github.io/PkgTemplates.jl/stable/) is a Julia package for creating new Julia packages in an easy, repeatable, and customizable way.
+[PkgTemplates](https://invenia.github.io/PkgTemplates.jl/stable/) is a Julia
+package for creating new Julia packages in an easy, repeatable, and customizable
+way. We provide here a short outline of the usage of this package with some remarks
+**referred to version** `v.0.7.6`.
 
-We provide here a short outline of the usage of this package. For more info, see the [official package documentation](https://invenia.github.io/PkgTemplates.jl/stable/).
+**NOTE:** [PkgTemplates](https://invenia.github.io/PkgTemplates.jl/stable/)
+usage has significantly varied compared to versions older than `v.0.7`. You can
+review the main changes at [Migrating To PkgTemplates 0.7+](https://invenia.github.io/PkgTemplates.jl/stable/migrating/).
 
-## Package installation
+## Package installation and usage
 
-The first time you use PkgTemplates in your environment, you need to install it.
+Read carefully the [User guide](https://invenia.github.io/PkgTemplates.jl/stable/user/),
+especially the sections
+[Template](https://invenia.github.io/PkgTemplates.jl/stable/user/#Template-1)
+and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
 
-```julia
-# Type ] to enter in pgk mode
-pkg> add PkgTemplates
-```
-
-If you have installed PkgTemplates some time ago, it is a good idea to update it.
-
-```julia
-pkg> up PkgTemplates
-```
-
-## Module load
-
-In order to use the module within the interactive `julia` environment, you can load it into the current scope:
+## Gridap.jl recommended template
 
 ```julia
-julia> using PkgTemplates
+    julia> import Pkg; Pkg.add("PkgTemplates")
+    julia> using PkgTemplates
+    julia> t = Template(;
+            user="gridap",
+            authors=["Your name <your-email>", "Large Scale Scientific Computing"],
+            dir=pwd(),
+            julia=v"1.1",
+            plugins=[
+                License(; name="MIT", path=nothing, destination="LICENSE.md"),
+                CompatHelper(),
+                Codecov(),
+                TravisCI(),
+                Documenter{TravisCI}(),
+                Git(;
+                    ignore=["*.jl.*.cov",
+                            "*.jl.cov",
+                            "*.jl.mem",
+                            "*.code-workspace",
+                            ".DS_Store",
+                            "docs/build/",
+                            "Manifest.toml",
+                            "tmp/"],
+                    ssh=true
+                ),
+            ],
+        )
+    julia> t("mypkg")
 ```
 
-## Package definition
+### OBSERVATIONS
 
-Once PkgTemplates have been loaded, you have to use its `Template` function to define a new package template.
+1. The above configuration will create a package named `mypkg` on the `pwd()`
+   folder with a *standard MIT license* (not the gridap one).
+2. The user field of the template must be set to the organisation name. For
+   instance, for Gridap packages to be published in the Gridap organisation we
+   must set `user="gridap"`. It becomes clear why in point 3.
+3. The above configuration *also* initialises a `git` repository at the `mypkg`
+   folder. If you change directory to `mypkg` and run `git remote -v`, you
+   should see that `origin`'s remote URL is set to
+   `git@github.com:gridap/mypkg.jl.git` (ready to be published).
 
-The simplest template requires no arguments. You should have configured Git (at least) `user.name`, `user.email` and `github.user` set up globally with `git config --global`.
-
-```julia
-julia> t = Template()
-```
-
-In addition, some of the template information (`user`, `host`, `license`, `authors`, `dir`, `julia_version`, `ssh`, `dev`, `manifest` and `plugins`) can be customized.
-
-To see all options of function `Template`, use the Julia help mode:
-
-```julia
-# Type ? to enter help mode
-help?> Template
-```
-
-### Plugins
-
-Plugins are one of the the strengths of PkgTemplates's customization. 
-
-**Gridap.jl** project use `TravisCI` (to generate the required files for Continuous Integration with TraviCI), and `Codecov` (to create the required files to code coverage measurement). `GithubPages` can be also used to integrate the  automated documentation generation.
-
-## Package generation
-
-To generate an already defined package, one can apply the `generate` function to a previously defined package.
-
-```julia
-julia> generate("MyPkg", t)
-```
-# Gridap.jl recommended template
-
-```julia
-julia> using PkgTemplates
-julia> t = Template(;
-           license="MIT",
-           authors=["Your name", "Large Scale Scientific Computing"],
-           julia_version=v"1.1",
-           dir=pwd(),
-           ssh=true,
-           plugins=[
-               TravisCI(),
-               Codecov(),
-               GitHubPages(),
-           ],
-       )
-julia> generate("MyPkg", t)
-```
-
-# Create a documentation template
-
-[Documenter](https://juliadocs.github.io/Documenter.jl/stable) is a julia package for building documentation of julia projects.
-
-Official [Documenter](https://juliadocs.github.io/Documenter.jl/stable) web page contains enough and clear information on how to create and develop documentation for julia projects. 
-
-In this section we only enumerate the required steps to create from scratch a [Documenter] project in order to enable automatic documentation deployment for GitHub hosted projects using TravisCI.
-
-1. Setup the folder structure ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/guide/#Setting-up-the-Folder-Structure-1)) 
-2. Create a TravisCI account ([+info](https://travis-ci.com/signin)) and accept to install it from GitHub([+info](https://github.com/settings/installations)).
-3. Create a pair of SSH keys ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#SSH-Deploy-Keys-1)). Configure TravisCI and GitHub integration adding this keys to `settings`.
-4. Configure TravisCI to add a new job to create the documentation ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#.travis.yml-Configuration-1)).
-5. Edit the `make.jl` julia file to enable automatic deployment throught GitHub Pages (`gh-pages` branch) ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#The-deploydocs-Function-1))
-
-# Posterior modifications
+## Posterior modifications
 As the package `PkgTemplates` does not provide the recommended configuration of `TravisCI` (by the Gridap community). Once created the project with the previous template, modify `.travis.yml` as following:
 
 ```yml
@@ -120,3 +88,17 @@ jobs:
           include("docs/make.jl");'
       after_success: skip
 ```
+
+## Create a documentation template
+
+[Documenter](https://juliadocs.github.io/Documenter.jl/stable) is a julia package for building documentation of julia projects.
+
+Official [Documenter](https://juliadocs.github.io/Documenter.jl/stable) web page contains enough and clear information on how to create and develop documentation for julia projects. 
+
+In this section we only enumerate the required steps to create from scratch a [Documenter] project in order to enable automatic documentation deployment for GitHub hosted projects using TravisCI.
+
+1. Setup the folder structure ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/guide/#Setting-up-the-Folder-Structure-1)) 
+2. Create a TravisCI account ([+info](https://travis-ci.com/signin)) and accept to install it from GitHub([+info](https://github.com/settings/installations)).
+3. Create a pair of SSH keys ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#SSH-Deploy-Keys-1)). Configure TravisCI and GitHub integration adding this keys to `settings`.
+4. Configure TravisCI to add a new job to create the documentation ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#.travis.yml-Configuration-1)).
+5. Edit the `make.jl` julia file to enable automatic deployment throught GitHub Pages (`gh-pages` branch) ([+info](https://juliadocs.github.io/Documenter.jl/stable/man/hosting/#The-deploydocs-Function-1))
