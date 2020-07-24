@@ -14,7 +14,7 @@ especially the sections
 [Template](https://invenia.github.io/PkgTemplates.jl/stable/user/#Template-1)
 and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
 
-## Gridap.jl recommended template
+## Gridap.jl recommended template for v.0.7.6
 
 ```julia
     julia> import Pkg; Pkg.add("PkgTemplates")
@@ -48,15 +48,15 @@ and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
 
 ### OBSERVATIONS
 
-1. The above configuration will create a package named `mypkg` on the `pwd()`
+1. The above configuration will create a package named `myPkg` on the `pwd()`
    folder with a *standard MIT license* (not the gridap one).
 2. The user field of the template must be set to the organisation name. For
    instance, for Gridap packages to be published in the Gridap organisation we
    must set `user="gridap"`. It becomes clear why in point 3.
-3. The above configuration *also* initialises a `git` repository at the `mypkg`
-   folder. If you change directory to `mypkg` and run `git remote -v`, you
+3. The above configuration *also* initialises a `git` repository at the `myPkg`
+   folder. If you change directory to `myPkg` and run `git remote -v`, you
    should see that `origin`'s remote URL is set to
-   `git@github.com:gridap/mypkg.jl.git` (ready to be published).
+   `git@github.com:gridap/myPkg.jl.git` (ready to be published).
 
 To use `github-ci` instead of `travis-ci`, substitute
 
