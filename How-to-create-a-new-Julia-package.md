@@ -1,5 +1,3 @@
-# Create a julia package template
-
 [PkgTemplates](https://invenia.github.io/PkgTemplates.jl/stable/) is a Julia
 package for creating new Julia packages in an easy, repeatable, and customizable
 way. We provide here a short outline of the usage of this package with some remarks
