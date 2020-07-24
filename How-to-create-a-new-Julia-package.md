@@ -45,7 +45,7 @@ and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
                 ),
             ],
         )
-    julia> t("mypkg")
+    julia> t("myPkg")
 ```
 
 ### OBSERVATIONS
@@ -59,6 +59,24 @@ and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
    folder. If you change directory to `mypkg` and run `git remote -v`, you
    should see that `origin`'s remote URL is set to
    `git@github.com:gridap/mypkg.jl.git` (ready to be published).
+
+To use `github-ci` instead of `travis-ci`, substitute
+
+```julia
+    TravisCI(),
+    Documenter{TravisCI}(),
+```
+
+by
+
+```julia
+    GitHubActions(;
+        osx=false,
+        windows=false,
+        extra_versions=["1.4"],
+    ),
+    Documenter{GitHubActions}(),
+```
 
 ## Posterior modifications
 As the package `PkgTemplates` does not provide the recommended configuration of `TravisCI` (by the Gridap community). Once created the project with the previous template, modify `.travis.yml` as following:
