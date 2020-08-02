@@ -46,8 +46,11 @@ To modify these settings open your VS Code Settings with <kbd>CMD</kbd>+<kbd>,</
         "files.trimTrailingWhitespace": true,
         "editor.rulers": [80],
     },
+    "julia.execution.resultType": "inline",
 }
 ```
+
+The option `"julia.execution.resultType": "inline"` is not mandatory, but highly suggested if you are moving to VSCode from Juno-Atom.
 
 ## 5. Learn how to run the debugger
 
