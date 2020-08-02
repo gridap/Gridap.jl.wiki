@@ -51,8 +51,7 @@ To modify these settings open your VS Code Settings with <kbd>CMD</kbd>+<kbd>,</
 
 ## 5. Learn how to run the debugger
 
-Watch the [video](VS_Code_Julia_Debugger_2020-07-06.mp4) by @amartinhuertas and read [this blog
-entry](https://discourse.julialang.org/t/ann-vs-code-extension-v0-15-released-with-debugger/36415)
+Watch the [video](https://www.youtube.com/watch?v=IdhnP00Y1Ks) from JuliaCon 2020. This [video](https://www.youtube.com/watch?v=rQ7D1lXt3GM&t=1344s) can also be interesting to know the status and plan as August 2020.
 
 ## 6. Choose a development workflow
 
