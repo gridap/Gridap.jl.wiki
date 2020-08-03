@@ -16,7 +16,6 @@ This page provides a collection of resources to make life easier to Gridap devel
 ### Workflows
 
 - [[REPL based workflow]]
-- [[Juno based workflow]]
 
 ### How to ...
 - [[How to create a new Julia package]]
