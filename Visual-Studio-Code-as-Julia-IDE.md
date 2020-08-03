@@ -1,5 +1,6 @@
 You can follow these steps to set up and work with VS Code as a Julia IDE, using the [Julia extension for Visual
-Studio Code](https://www.julia-vscode.org/). 
+Studio Code](https://www.julia-vscode.org/). You need to install VS Code and the extensions `julialang.language-julia`. Other 
+nice extension is `ms-vsliveshare.vsliveshare` for real-time remote collaborative development.
 
 The instructions were written for
 VS Code version 1.47.2 and the 0.17.7 version of the extension.
