@@ -34,5 +34,5 @@ Things to be done before triggering a release.
 
 1. Before releasing, make sure that the `NEWS.md` file contains the right date and version number and that `Project.toml` has the right version number.
 
-2. After a large refactoring, it is convenint to check that the tests in the Tutorials package pass for the Gridap version you want to register. For breaking releases, you sometimes need to create a new branch in the Tutorial repo to update the tutorials to the new syntax introduced in your release (if it is the case).
+2. After a large refactoring, it is convenient to check that the tests in the Tutorials package pass for the Gridap version you want to register. For breaking releases, you sometimes need to create a new branch in the Tutorial repo to update the tutorials to the new syntax introduced in your release (if it is the case).
 
