@@ -4,7 +4,7 @@ Assuming that your local project *MyPackage* clone is hosted in `$MYPACKAGE_DIR`
 
 The documentation directory (`$MYPACKAGE_DIR/docs`) is itself a julia project. It contains its own `Project.toml` file, a `make.jl` julia file and some more content under `$MYPACKAGE_DIR/docs/src` directory.
 
-Assuming also that you already has a Julia version available in your local machine, to generate the documentation locally, you need to start Julia REPL from the package directory::
+Assuming also that you already have a Julia version available in your local machine, to generate the documentation locally, you need to start Julia REPL from the package directory::
 
 ```shell
 $ cd $MYPACKAGE_DIR
