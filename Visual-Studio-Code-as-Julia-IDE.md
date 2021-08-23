@@ -73,7 +73,11 @@ workflow and read the [Running
 code](https://www.julia-vscode.org/docs/stable/userguide/runningcode/) section
 of the extension documentation.
 
-## 7. Further references
+## 7. Native notebook support for Jupyter notebooks
+
+The Julia VS Code extension allows you to run Julia-code Jupyter notebooks in VS Code, without using IJulia. Please, see how [here](https://youtu.be/kl3ySM4o-dw?t=124). There are two things you should do that are not mentioned in the video: (1) Also install the python extension and (2) Check the option "Notebook Controller" in the Julia VS Code extension.
+
+## 8. Further references
 
 * [Extension documentation](https://www.julia-vscode.org/docs/stable/)
 * [Compiling sysimages](https://www.julia-vscode.org/docs/stable/userguide/compilesysimage/)
@@ -81,3 +85,4 @@ of the extension documentation.
   workarounds](https://github.com/julia-vscode/julia-vscode/wiki/Known-issues-and-workarounds)
   (e.g. undesired bracket autocompletion with `OhMyREPL.jl`)
 * [Debugging in VS Code](https://code.visualstudio.com/docs/editor/debugging)
+* [New features announced in JuliaCon 2021](https://www.youtube.com/watch?v=kl3ySM4o-dw)
