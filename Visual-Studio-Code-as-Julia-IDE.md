@@ -77,7 +77,20 @@ of the extension documentation.
 
 The Julia VS Code extension allows you to run Julia-code Jupyter notebooks in VS Code, without using IJulia. Please, see how [here](https://youtu.be/kl3ySM4o-dw?t=124). There are two things you should do that are not mentioned in the video: (1) Also install the python extension and (2) Check the option "Notebook Controller" in the Julia VS Code extension.
 
-## 8. Further references
+## 8. Shared sessions of VS Code
+
+With the [Live Share extension for VS Code](https://code.visualstudio.com/learn/collaboration/live-share), we are able to simultaneously work on (and execute) Gridap code as though we are in a Google Docs. The setup is relatively simple, the usage is intuitive and the performance seems good (e.g. very little lag). The extension also comes with an extra add-on for an audio call (which works pretty well for 1-on-1). 
+
+### Remarks
+
+* Minor glitches with shared REPL sessions
+* Displaying PDFs in the shared session (maybe the tex extension works)
+* Sharing the workspace variables of the shared REPL session
+* Opening a shared debugging session
+* The terminal and REPL are in read only mode by default. The host needs to change it to read/write mode if you want the other members to be able to execute
+* You need to trust the session you join, in order to use some functionalities (e.g. audio call)
+
+## 9. Further references
 
 * [Extension documentation](https://www.julia-vscode.org/docs/stable/)
 * [Compiling sysimages](https://www.julia-vscode.org/docs/stable/userguide/compilesysimage/)
