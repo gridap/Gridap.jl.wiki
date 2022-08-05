@@ -25,7 +25,7 @@ and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
             user="gridap",
             authors=["Your name <your-email>"],
             dir=pwd(),
-            julia=v"1.6",
+            julia=v"1.7",
             plugins=[
                 License(; name="MIT", path=nothing, destination="LICENSE.md"),
                 CompatHelper(),
