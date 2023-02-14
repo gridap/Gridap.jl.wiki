@@ -11,10 +11,10 @@ review the main changes at [Migrating To PkgTemplates 0.7+](https://juliaci.gith
 
 ## Package installation and usage
 
-Read carefully the [User guide](https://invenia.github.io/PkgTemplates.jl/stable/user/),
+Read carefully the [User guide](https://juliaci.github.io/PkgTemplates.jl/stable/user/),
 especially the sections
-[Template](https://invenia.github.io/PkgTemplates.jl/stable/user/#Template-1)
-and [Plugins](https://invenia.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
+[Template](https://juliaci.github.io/PkgTemplates.jl/stable/user/#Template-1)
+and [Plugins](https://juliaci.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
 
 ## Gridap.jl recommended template for v.0.7.6
 
