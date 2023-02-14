@@ -1,13 +1,13 @@
 [PkgTemplates](https://juliaci.github.io/PkgTemplates.jl/stable/) is a Julia
 package for creating new Julia packages in an easy, repeatable, and customizable
-way. We provide here a short outline of the usage of this package with some remarks
-**referred to version** `v.0.7.6`.
+way. 
+
+We provide here a short outline of the usage of this package, **originally** 
+referring to `v.0.7.6`, but still working for `v.0.7.31`.
 
 **NOTE:** [PkgTemplates](https://juliaci.github.io/PkgTemplates.jl/stable/)
 usage has significantly varied compared to versions older than `v.0.7`. You can
 review the main changes at [Migrating To PkgTemplates 0.7+](https://juliaci.github.io/PkgTemplates.jl/stable/migrating/).
-
-**NOTE:** I (@amartinhuertas) tried the instructions below with `PkgTemplates` `v0.7.20` and they worked just fine verbatim
 
 ## Package installation and usage
 
