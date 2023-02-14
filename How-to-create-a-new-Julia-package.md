@@ -54,7 +54,7 @@ and [Plugins](https://juliaci.github.io/PkgTemplates.jl/stable/user/#Plugins-1).
 ### OBSERVATIONS
 
 1. The above configuration will create a package named `myPkg` on the `pwd()`
-   folder with a *standard MIT license* (not the gridap one).
+   folder with a *standard MIT license* (the same one as gridap).
 2. The user field of the template must be set to the organisation name. For
    instance, for Gridap packages to be published in the Gridap organisation we
    must set `user="gridap"`. It becomes clear why in point 3.
